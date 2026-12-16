@@ -1,0 +1,44 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "john_doe",
+      "email": "john@example.com",
+      "password": "password123",
+      "fullName": "John Doe",
+      "createdAt": "2026-02-17T10:00:00Z"
+    },
+    {
+      "username": "risna",
+      "email": "fathimarisna9633@gmail.com",
+      "password": "123456",
+      "fullName": "fathima risna",
+      "createdAt": "2026-12-05T20:58:04.552Z",
+      "id": 2
+    },
+    {
+      "username": "mammuhh",
+      "email": "muhammed011@gmail.com",
+      "password": "qwer1234",
+      "fullName": "muhammed",
+      "createdAt": "2026-10-16T10:46:37.255Z",
+      "id": 3
+    },
+    {
+      "username": "yahyaaa",
+      "email": "yahyamihaj85@gmail.com",
+      "password": "qwer4321",
+      "fullName": "minhaj",
+      "createdAt": "2026-10-16T10:50:57.416Z",
+      "id": 4
+    },
+    {
+      "username": "rxnh",
+      "email": "fathimarisna7034@gmail.com",
+      "password": "fathh123",
+      "fullName": "risna bk",
+      "createdAt": "2026-12-06T04:46:59.040Z",
+      "id": 5
+    }
+  ]
+}
